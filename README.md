@@ -1,38 +1,50 @@
-# Autonomous Browser Agent
+# 🤖 Autonomous Browser Agent
 
-## Overview
-
-Autonomous Browser Agent is a Python-based browser automation project developed using Playwright. The application automates common web browsing tasks such as searching on Google, searching products on Amazon and Flipkart, capturing screenshots, and saving the collected results in JSON format.
-
-The project demonstrates browser automation techniques and backend programming concepts through an easy-to-use command-line interface.
-
----
-
-## Features
-
-* Launches a Chromium browser automatically.
-* Searches Google for a specified query.
-* Searches products on Amazon.
-* Searches products on Flipkart.
-* Extracts the first product title (when available).
-* Captures screenshots of each website.
-* Saves extracted information to a JSON file.
-* Handles basic exceptions to prevent unexpected crashes.
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python\&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-Browser%20Automation-green?logo=playwright\&logoColor=white)
+![Backend](https://img.shields.io/badge/Backend-Python-orange)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+![GitHub last commit](https://img.shields.io/github/last-commit/AkshayaKamuni-git/YOUR_REPOSITORY_NAME)
+![GitHub repo size](https://img.shields.io/github/repo-size/AkshayaKamuni-git/YOUR_REPOSITORY_NAME)
 
 ---
 
-## Technologies Used
+## 📌 Overview
 
-* Python
+Autonomous Browser Agent is a Python-based browser automation project developed using Playwright. The application automates common browser tasks such as searching Google, Amazon, and Flipkart, capturing screenshots, and storing extracted information in JSON format.
+
+This project demonstrates browser automation, backend development, exception handling, and automated data extraction using Python.
+
+---
+
+## ✨ Features
+
+* 🌐 Launches Chromium browser automatically
+* 🔍 Searches Google
+* 🛒 Searches products on Amazon
+* 🛍️ Searches products on Flipkart
+* 📄 Extracts product information
+* 📸 Captures browser screenshots
+* 💾 Saves extracted results as JSON
+* ⚠️ Handles basic runtime exceptions
+* 📂 Organizes outputs into dedicated folders
+
+---
+
+## 🛠️ Technologies Used
+
+* Python 3.12
 * Playwright
 * BeautifulSoup4
 * lxml
 * python-dotenv
 * JSON
+* VS Code
 
 ---
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 Autonomous-Browser-Agent/
@@ -42,34 +54,31 @@ Autonomous-Browser-Agent/
 ├── requirements.txt
 ├── .env
 ├── README.md
-├── output/
-│   └── results.json
-└── screenshots/
 ```
 
 ---
 
-## Installation
+## ⚙️ Installation
 
-1. Clone the repository.
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Autonomous-Browser-Agent.git
+git clone (https://github.com/AkshayaKamuni-git/Autonomous-Browser-Agent)
 ```
 
-2. Open the project folder.
+### 2. Navigate to the Project
 
 ```bash
 cd Autonomous-Browser-Agent
 ```
 
-3. Install the required packages.
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Install Playwright browsers.
+### 4. Install Playwright Browsers
 
 ```bash
 py -3.12 -m playwright install
@@ -77,24 +86,28 @@ py -3.12 -m playwright install
 
 ---
 
-## Running the Project
-
-Run the following command:
+## ▶️ Run the Project
 
 ```bash
 py -3.12 main.py
 ```
 
-The browser will launch automatically and execute the implemented browser tasks.
+The browser will launch automatically and execute the configured browser automation tasks.
 
 ---
 
-## Output
+## 📤 Output
 
-The application generates:
+After execution, the project generates:
 
-* Browser screenshots inside the `screenshots` folder.
-* Extracted results in `output/results.json`.
+
+### 📄 JSON Output
+
+Stored inside:
+
+```text
+output/results.json
+```
 
 Example:
 
@@ -107,37 +120,64 @@ Example:
 
 ---
 
-## Future Enhancements
+## 📷 Sample Workflow
 
-* Support natural language task input.
-* AI-powered autonomous browser navigation.
-* Price comparison across multiple websites.
-* Automatic report generation.
-* Voice command support.
-* Integration with browser agent frameworks.
+1. Launch Browser
+2. Open Google
+3. Search Product
+4. Visit Amazon
+5. Extract Product Information
+6. Visit Flipkart
+7. Extract Product Information
+8. Capture Screenshots
+9. Save Results
+10. Close Browser
 
 ---
 
-## Learning Outcomes
+## 🚀 Future Enhancements
+
+* AI-powered autonomous task planning
+* Natural language task execution
+* Price comparison across multiple websites
+* Voice command support
+* PDF report generation
+* Multi-tab browser automation
+* Support for additional e-commerce websites
+* Real-time browser activity logging
+
+---
+
+## 🎯 Learning Outcomes
 
 This project helped in understanding:
 
-* Browser automation using Playwright.
-* Backend application development with Python.
-* Web interaction and navigation.
-* Data extraction from websites.
-* JSON file handling.
-* Exception handling.
-* Automated screenshot capture.
+* Browser automation using Playwright
+* Backend application development with Python
+* Automated web interaction
+* Data extraction from websites
+* JSON file handling
+* Exception handling
+* Screenshot automation
+* File and folder management
 
 ---
 
-## Author
+## 👩‍💻 Author
 
 **Akshaya Kamuni**
 
-Computer Science Engineering Student
+B.Tech Computer Science Engineering Student
 
 ACE Engineering College
 
 Hyderabad, Telangana, India
+
+### Connect with Me
+
+* GitHub: https://github.com/AkshayaKamuni-git
+* LinkedIn: https://www.linkedin.com/in/akshaya-kamuni-532b9332a/
+
+---
+
+
